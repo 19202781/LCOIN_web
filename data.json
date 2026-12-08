@@ -2,13 +2,13 @@
   "contract": "BFUu1ZkJRHLXw5QVSugjhegxEtnWJUMfkpS6rWX5pump",
   "contractShort": "BFUu1Z...5pump",
   "holders": 8,
-  "liquiditySol": "~0.44 SOL",
-  "liquidityUsd": "≈ $31",
+  "liquiditySol": "~0.447 SOL",
+  "liquidityUsd": "≈ $26.10",
   "pair": "LCOIN/SOL",
   "network": "Solana",
   "totalSupply": "1,000,000,000 $LCN",
-  "circulatingSupply": "~98.5% (~985,000,000 $LCN)",
-  "creatorAllocation": "1.46%",
+  "circulatingSupply": "~98.48% (~984,752,495.390967 $LCN)",
+  "creatorAllocation": "1.48%",
   "tax": "0% buy / 0% sell",
   "mintFreeze": "N/A (verify on Solscan)",
   "lastUpdate": "Nov 26, 2026",
@@ -20,7 +20,7 @@
   },
   "updates": [
     {
-      "date": "Nov 26, 2026",
+      "date": "Dic 08, 2026",
       "text": "Landing restructured. New approach: transparency, real data, early stage. No promises, step by step."
     }
   ]
